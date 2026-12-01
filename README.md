@@ -1,11 +1,11 @@
 <!-- Header Dinamis -->
 <div align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&vCenter=true&width=650&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Bintang+Gilangkasa!(Angkasa);Data+Science+Student+%40+UIN+Salatiga;Aspiring+Data+Engineer+%26+ML+Developer;Frontend+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&vCenter=true&width=650&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Bintang+Gilangkasa!;Data+Science+Student+at+UIN+Salatiga;Aspiring+Data+Engineer+%26+ML+Developer;Frontend+Developer" alt="Typing SVG" />
 </div>
 
 ### 🚀 About Me
 
-Final-year **Data Science** student at **Universitas Islam Negeri Salatiga** with hands-on experience in **Data Engineering**, **Machine Learning**, and **Full-Stack / Frontend Web Development**. 
+Final-year **Data Science** student at **Universitas Islam Negeri Salatiga** with hands-on experience in **Data Engineering**, **Data Analyst**, **Machine Learning**, and **Frontend Web Development**. 
 
 - 🔭 **Current Focus:** Building end-to-end data pipelines, predictive modeling, and responsive web applications.
 - 🌱 **Exploring:** Scalable data architectures, spatial & tabular analytics, and modern backend APIs.
