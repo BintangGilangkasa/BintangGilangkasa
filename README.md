@@ -27,8 +27,8 @@ class BintangGilangkasa:
     def __init__(self):
         self.role = "Data Science Student & Frontend Developer Intern"
         self.education = "UIN Salatiga"
-        self.interests = ["Data Engineering", "Machine Learning", "Data Analytics", "Web Dev"]
-        self.open_to = ["Data Engineer", "Data Scientist", "ML Developer", "Fullstack/Frontend Roles"]
+        self.interests = ["Data Engineering", "Machine Learning", "Data Analytics", "Web Developer"]
+        self.open_to = ["Data Engineer", "Data Scientist", "ML Developer", "Fullstack/Frontend Developer"]
 
     def say_hello(self):
         return "Thanks for visiting! Feel free to explore my repos or reach out for a chat 🚀"
