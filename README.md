@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:064E3B,100:1ED760&height=120&section=header" width="100%" />
 
 <!-- Typing Animation -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=1ED760&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Bintang+Gilangkasa+%F0%9F%91%8B;Final-Year+Data+Science+Student+%F0%9F%93%8A;Frontend+Developer+%F0%9F%92%BB;Aspiring+Data+Engineer+%26+ML+Enthusiast+%F0%9F%A4%96" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=1ED760&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Bintang+Gilangkasa;Final-Year+Data+Science+Student;Frontend+Developer;Aspiring+Data+Engineer+%26+ML+Enthusiast" alt="Typing SVG" />
 
 <p>
   <strong>Turning messy data into clear insights & building web apps people enjoy using.</strong>
@@ -16,7 +16,7 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 Hey! Glad you stopped by 👋 I'm **Bintang**, a final-year **Data Science** student at **Universitas Islam Negeri (UIN) Salatiga**. 
 
@@ -41,7 +41,7 @@ class BintangGilangkasa:
 
 ---
 
-## 🚀 What I'm Building
+## What I'm Building
 
 | Area | Current Focus |
 | :--- | :--- |
@@ -52,7 +52,7 @@ class BintangGilangkasa:
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## Tech Stack & Tools
 
 <div align="center">
 
@@ -76,7 +76,7 @@ class BintangGilangkasa:
 
 ---
 
-## 📊 GitHub Stats & Activity
+## GitHub Stats & Activity
 
 <div align="center">
 
@@ -95,7 +95,7 @@ class BintangGilangkasa:
 
 ---
 
-## 🌐 Let's Connect!
+## Let's Connect!
 
 Whether you want to collaborate on a project, discuss data & web tech, or just say hi — my inbox is always open!
 
